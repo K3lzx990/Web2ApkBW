@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bw_black">#000000</color>
+    <color name="bw_dark_gray">#1A1A1A</color>
+    <color name="bw_border">#333333</color>
+    <color name="bw_white">#FFFFFF</color>
+    <color name="bw_gray_text">#B0B0B0</color>
+</resources>
